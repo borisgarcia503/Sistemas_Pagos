@@ -1,0 +1,14 @@
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.AssemblyInfoInputs.cache
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.AssemblyInfo.cs
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.csproj.CoreCompileInputs.cache
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\bin\Debug\net8.0\Sistema_Pagos.exe
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\bin\Debug\net8.0\Sistema_Pagos.deps.json
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\bin\Debug\net8.0\Sistema_Pagos.runtimeconfig.json
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\bin\Debug\net8.0\Sistema_Pagos.dll
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\bin\Debug\net8.0\Sistema_Pagos.pdb
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.dll
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\refint\Sistema_Pagos.dll
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.pdb
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\Sistema_Pagos.genruntimeconfig.cache
+C:\Users\chuch\Desktop\Sistema\Sistema_Pagos\Sistema_Pagos\obj\Debug\net8.0\ref\Sistema_Pagos.dll
